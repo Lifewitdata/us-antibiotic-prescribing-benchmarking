@@ -1,0 +1,307 @@
+antibiotic_class,year,location,age,sex,rate
+All classes,2019,Alabama,All ages,All Sexes (total),1108.0
+All classes,2019,Alaska,All ages,All Sexes (total),447.0
+All classes,2019,Arizona,All ages,All Sexes (total),670.0
+All classes,2019,Arkansas,All ages,All Sexes (total),1028.0
+All classes,2019,California,All ages,All Sexes (total),519.0
+All classes,2019,Colorado,All ages,All Sexes (total),513.0
+All classes,2019,Connecticut,All ages,All Sexes (total),788.0
+All classes,2019,Delaware,All ages,All Sexes (total),794.0
+All classes,2019,District Of Columbia,All ages,All Sexes (total),798.0
+All classes,2019,Florida,All ages,All Sexes (total),795.0
+All classes,2019,Georgia,All ages,All Sexes (total),836.0
+All classes,2019,Hawaii,All ages,All Sexes (total),569.0
+All classes,2019,Idaho,All ages,All Sexes (total),625.0
+All classes,2019,Illinois,All ages,All Sexes (total),754.0
+All classes,2019,Indiana,All ages,All Sexes (total),855.0
+All classes,2019,Iowa,All ages,All Sexes (total),861.0
+All classes,2019,Kansas,All ages,All Sexes (total),882.0
+All classes,2019,Kentucky,All ages,All Sexes (total),1143.0
+All classes,2019,Louisiana,All ages,All Sexes (total),1110.0
+All classes,2019,Maine,All ages,All Sexes (total),679.0
+All classes,2019,Maryland,All ages,All Sexes (total),710.0
+All classes,2019,Massachusetts,All ages,All Sexes (total),696.0
+All classes,2019,Michigan,All ages,All Sexes (total),816.0
+All classes,2019,Minnesota,All ages,All Sexes (total),581.0
+All classes,2019,Mississippi,All ages,All Sexes (total),1130.0
+All classes,2019,Missouri,All ages,All Sexes (total),798.0
+All classes,2019,Montana,All ages,All Sexes (total),589.0
+All classes,2019,Nebraska,All ages,All Sexes (total),920.0
+All classes,2019,Nevada,All ages,All Sexes (total),654.0
+All classes,2019,New Hampshire,All ages,All Sexes (total),688.0
+All classes,2019,New Jersey,All ages,All Sexes (total),844.0
+All classes,2019,New Mexico,All ages,All Sexes (total),640.0
+All classes,2019,New York,All ages,All Sexes (total),853.0
+All classes,2019,North Carolina,All ages,All Sexes (total),789.0
+All classes,2019,North Dakota,All ages,All Sexes (total),696.0
+All classes,2019,Ohio,All ages,All Sexes (total),882.0
+All classes,2019,Oklahoma,All ages,All Sexes (total),843.0
+All classes,2019,Oregon,All ages,All Sexes (total),491.0
+All classes,2019,Pennsylvania,All ages,All Sexes (total),806.0
+All classes,2019,Rhode Island,All ages,All Sexes (total),828.0
+All classes,2019,South Carolina,All ages,All Sexes (total),874.0
+All classes,2019,South Dakota,All ages,All Sexes (total),773.0
+All classes,2019,Tennessee,All ages,All Sexes (total),1046.0
+All classes,2019,Texas,All ages,All Sexes (total),805.0
+All classes,2019,Utah,All ages,All Sexes (total),663.0
+All classes,2019,Vermont,All ages,All Sexes (total),606.0
+All classes,2019,Virginia,All ages,All Sexes (total),751.0
+All classes,2019,Washington,All ages,All Sexes (total),507.0
+All classes,2019,West Virginia,All ages,All Sexes (total),1193.0
+All classes,2019,Wisconsin,All ages,All Sexes (total),621.0
+All classes,2019,Wyoming,All ages,All Sexes (total),738.0
+All classes,2020,Alabama,All ages,All Sexes (total),922.0
+All classes,2020,Alaska,All ages,All Sexes (total),348.0
+All classes,2020,Arizona,All ages,All Sexes (total),547.0
+All classes,2020,Arkansas,All ages,All Sexes (total),844.0
+All classes,2020,California,All ages,All Sexes (total),421.0
+All classes,2020,Colorado,All ages,All Sexes (total),418.0
+All classes,2020,Connecticut,All ages,All Sexes (total),617.0
+All classes,2020,Delaware,All ages,All Sexes (total),618.0
+All classes,2020,District Of Columbia,All ages,All Sexes (total),627.0
+All classes,2020,Florida,All ages,All Sexes (total),656.0
+All classes,2020,Georgia,All ages,All Sexes (total),682.0
+All classes,2020,Hawaii,All ages,All Sexes (total),420.0
+All classes,2020,Idaho,All ages,All Sexes (total),506.0
+All classes,2020,Illinois,All ages,All Sexes (total),606.0
+All classes,2020,Indiana,All ages,All Sexes (total),680.0
+All classes,2020,Iowa,All ages,All Sexes (total),665.0
+All classes,2020,Kansas,All ages,All Sexes (total),690.0
+All classes,2020,Kentucky,All ages,All Sexes (total),887.0
+All classes,2020,Louisiana,All ages,All Sexes (total),920.0
+All classes,2020,Maine,All ages,All Sexes (total),517.0
+All classes,2020,Maryland,All ages,All Sexes (total),562.0
+All classes,2020,Massachusetts,All ages,All Sexes (total),548.0
+All classes,2020,Michigan,All ages,All Sexes (total),657.0
+All classes,2020,Minnesota,All ages,All Sexes (total),455.0
+All classes,2020,Mississippi,All ages,All Sexes (total),956.0
+All classes,2020,Missouri,All ages,All Sexes (total),644.0
+All classes,2020,Montana,All ages,All Sexes (total),459.0
+All classes,2020,Nebraska,All ages,All Sexes (total),718.0
+All classes,2020,Nevada,All ages,All Sexes (total),538.0
+All classes,2020,New Hampshire,All ages,All Sexes (total),543.0
+All classes,2020,New Jersey,All ages,All Sexes (total),656.0
+All classes,2020,New Mexico,All ages,All Sexes (total),519.0
+All classes,2020,New York,All ages,All Sexes (total),675.0
+All classes,2020,North Carolina,All ages,All Sexes (total),625.0
+All classes,2020,North Dakota,All ages,All Sexes (total),547.0
+All classes,2020,Ohio,All ages,All Sexes (total),698.0
+All classes,2020,Oklahoma,All ages,All Sexes (total),675.0
+All classes,2020,Oregon,All ages,All Sexes (total),398.0
+All classes,2020,Pennsylvania,All ages,All Sexes (total),647.0
+All classes,2020,Rhode Island,All ages,All Sexes (total),635.0
+All classes,2020,South Carolina,All ages,All Sexes (total),700.0
+All classes,2020,South Dakota,All ages,All Sexes (total),612.0
+All classes,2020,Tennessee,All ages,All Sexes (total),842.0
+All classes,2020,Texas,All ages,All Sexes (total),637.0
+All classes,2020,Utah,All ages,All Sexes (total),541.0
+All classes,2020,Vermont,All ages,All Sexes (total),489.0
+All classes,2020,Virginia,All ages,All Sexes (total),591.0
+All classes,2020,Washington,All ages,All Sexes (total),397.0
+All classes,2020,West Virginia,All ages,All Sexes (total),974.0
+All classes,2020,Wisconsin,All ages,All Sexes (total),498.0
+All classes,2020,Wyoming,All ages,All Sexes (total),586.0
+All classes,2021,Alabama,All ages,All Sexes (total),985.0
+All classes,2021,Alaska,All ages,All Sexes (total),354.0
+All classes,2021,Arizona,All ages,All Sexes (total),566.0
+All classes,2021,Arkansas,All ages,All Sexes (total),927.0
+All classes,2021,California,All ages,All Sexes (total),411.0
+All classes,2021,Colorado,All ages,All Sexes (total),425.0
+All classes,2021,Connecticut,All ages,All Sexes (total),605.0
+All classes,2021,Delaware,All ages,All Sexes (total),619.0
+All classes,2021,District Of Columbia,All ages,All Sexes (total),673.0
+All classes,2021,Florida,All ages,All Sexes (total),721.0
+All classes,2021,Georgia,All ages,All Sexes (total),749.0
+All classes,2021,Hawaii,All ages,All Sexes (total),392.0
+All classes,2021,Idaho,All ages,All Sexes (total),514.0
+All classes,2021,Illinois,All ages,All Sexes (total),604.0
+All classes,2021,Indiana,All ages,All Sexes (total),701.0
+All classes,2021,Iowa,All ages,All Sexes (total),677.0
+All classes,2021,Kansas,All ages,All Sexes (total),724.0
+All classes,2021,Kentucky,All ages,All Sexes (total),938.0
+All classes,2021,Louisiana,All ages,All Sexes (total),1015.0
+All classes,2021,Maine,All ages,All Sexes (total),508.0
+All classes,2021,Maryland,All ages,All Sexes (total),551.0
+All classes,2021,Massachusetts,All ages,All Sexes (total),545.0
+All classes,2021,Michigan,All ages,All Sexes (total),675.0
+All classes,2021,Minnesota,All ages,All Sexes (total),466.0
+All classes,2021,Mississippi,All ages,All Sexes (total),1083.0
+All classes,2021,Missouri,All ages,All Sexes (total),675.0
+All classes,2021,Montana,All ages,All Sexes (total),472.0
+All classes,2021,Nebraska,All ages,All Sexes (total),760.0
+All classes,2021,Nevada,All ages,All Sexes (total),540.0
+All classes,2021,New Hampshire,All ages,All Sexes (total),538.0
+All classes,2021,New Jersey,All ages,All Sexes (total),635.0
+All classes,2021,New Mexico,All ages,All Sexes (total),530.0
+All classes,2021,New York,All ages,All Sexes (total),666.0
+All classes,2021,North Carolina,All ages,All Sexes (total),644.0
+All classes,2021,North Dakota,All ages,All Sexes (total),581.0
+All classes,2021,Ohio,All ages,All Sexes (total),718.0
+All classes,2021,Oklahoma,All ages,All Sexes (total),766.0
+All classes,2021,Oregon,All ages,All Sexes (total),387.0
+All classes,2021,Pennsylvania,All ages,All Sexes (total),643.0
+All classes,2021,Rhode Island,All ages,All Sexes (total),600.0
+All classes,2021,South Carolina,All ages,All Sexes (total),765.0
+All classes,2021,South Dakota,All ages,All Sexes (total),670.0
+All classes,2021,Tennessee,All ages,All Sexes (total),904.0
+All classes,2021,Texas,All ages,All Sexes (total),708.0
+All classes,2021,Utah,All ages,All Sexes (total),555.0
+All classes,2021,Vermont,All ages,All Sexes (total),460.0
+All classes,2021,Virginia,All ages,All Sexes (total),592.0
+All classes,2021,Washington,All ages,All Sexes (total),389.0
+All classes,2021,West Virginia,All ages,All Sexes (total),1022.0
+All classes,2021,Wisconsin,All ages,All Sexes (total),502.0
+All classes,2021,Wyoming,All ages,All Sexes (total),619.0
+All classes,2022,Alabama,All ages,All Sexes (total),1030.0
+All classes,2022,Alaska,All ages,All Sexes (total),403.0
+All classes,2022,Arizona,All ages,All Sexes (total),634.0
+All classes,2022,Arkansas,All ages,All Sexes (total),1020.0
+All classes,2022,California,All ages,All Sexes (total),470.0
+All classes,2022,Colorado,All ages,All Sexes (total),484.0
+All classes,2022,Connecticut,All ages,All Sexes (total),694.0
+All classes,2022,Delaware,All ages,All Sexes (total),703.0
+All classes,2022,District Of Columbia,All ages,All Sexes (total),748.0
+All classes,2022,Florida,All ages,All Sexes (total),781.0
+All classes,2022,Georgia,All ages,All Sexes (total),802.0
+All classes,2022,Hawaii,All ages,All Sexes (total),474.0
+All classes,2022,Idaho,All ages,All Sexes (total),565.0
+All classes,2022,Illinois,All ages,All Sexes (total),701.0
+All classes,2022,Indiana,All ages,All Sexes (total),782.0
+All classes,2022,Iowa,All ages,All Sexes (total),760.0
+All classes,2022,Kansas,All ages,All Sexes (total),803.0
+All classes,2022,Kentucky,All ages,All Sexes (total),1053.0
+All classes,2022,Louisiana,All ages,All Sexes (total),1066.0
+All classes,2022,Maine,All ages,All Sexes (total),571.0
+All classes,2022,Maryland,All ages,All Sexes (total),631.0
+All classes,2022,Massachusetts,All ages,All Sexes (total),621.0
+All classes,2022,Michigan,All ages,All Sexes (total),755.0
+All classes,2022,Minnesota,All ages,All Sexes (total),522.0
+All classes,2022,Mississippi,All ages,All Sexes (total),1149.0
+All classes,2022,Missouri,All ages,All Sexes (total),731.0
+All classes,2022,Montana,All ages,All Sexes (total),522.0
+All classes,2022,Nebraska,All ages,All Sexes (total),824.0
+All classes,2022,Nevada,All ages,All Sexes (total),619.0
+All classes,2022,New Hampshire,All ages,All Sexes (total),615.0
+All classes,2022,New Jersey,All ages,All Sexes (total),749.0
+All classes,2022,New Mexico,All ages,All Sexes (total),617.0
+All classes,2022,New York,All ages,All Sexes (total),766.0
+All classes,2022,North Carolina,All ages,All Sexes (total),722.0
+All classes,2022,North Dakota,All ages,All Sexes (total),649.0
+All classes,2022,Ohio,All ages,All Sexes (total),798.0
+All classes,2022,Oklahoma,All ages,All Sexes (total),808.0
+All classes,2022,Oregon,All ages,All Sexes (total),435.0
+All classes,2022,Pennsylvania,All ages,All Sexes (total),732.0
+All classes,2022,Rhode Island,All ages,All Sexes (total),697.0
+All classes,2022,South Carolina,All ages,All Sexes (total),820.0
+All classes,2022,South Dakota,All ages,All Sexes (total),722.0
+All classes,2022,Tennessee,All ages,All Sexes (total),967.0
+All classes,2022,Texas,All ages,All Sexes (total),780.0
+All classes,2022,Utah,All ages,All Sexes (total),625.0
+All classes,2022,Vermont,All ages,All Sexes (total),524.0
+All classes,2022,Virginia,All ages,All Sexes (total),682.0
+All classes,2022,Washington,All ages,All Sexes (total),437.0
+All classes,2022,West Virginia,All ages,All Sexes (total),1184.0
+All classes,2022,Wisconsin,All ages,All Sexes (total),554.0
+All classes,2022,Wyoming,All ages,All Sexes (total),689.0
+All classes,2023,Alabama,All ages,All Sexes (total),1061.0
+All classes,2023,Alaska,All ages,All Sexes (total),426.0
+All classes,2023,Arizona,All ages,All Sexes (total),632.0
+All classes,2023,Arkansas,All ages,All Sexes (total),1039.0
+All classes,2023,California,All ages,All Sexes (total),504.0
+All classes,2023,Colorado,All ages,All Sexes (total),514.0
+All classes,2023,Connecticut,All ages,All Sexes (total),770.0
+All classes,2023,Delaware,All ages,All Sexes (total),759.0
+All classes,2023,District Of Columbia,All ages,All Sexes (total),826.0
+All classes,2023,Florida,All ages,All Sexes (total),809.0
+All classes,2023,Georgia,All ages,All Sexes (total),835.0
+All classes,2023,Hawaii,All ages,All Sexes (total),550.0
+All classes,2023,Idaho,All ages,All Sexes (total),560.0
+All classes,2023,Illinois,All ages,All Sexes (total),762.0
+All classes,2023,Indiana,All ages,All Sexes (total),824.0
+All classes,2023,Iowa,All ages,All Sexes (total),766.0
+All classes,2023,Kansas,All ages,All Sexes (total),837.0
+All classes,2023,Kentucky,All ages,All Sexes (total),1128.0
+All classes,2023,Louisiana,All ages,All Sexes (total),1097.0
+All classes,2023,Maine,All ages,All Sexes (total),624.0
+All classes,2023,Maryland,All ages,All Sexes (total),692.0
+All classes,2023,Massachusetts,All ages,All Sexes (total),682.0
+All classes,2023,Michigan,All ages,All Sexes (total),802.0
+All classes,2023,Minnesota,All ages,All Sexes (total),564.0
+All classes,2023,Mississippi,All ages,All Sexes (total),1191.0
+All classes,2023,Missouri,All ages,All Sexes (total),776.0
+All classes,2023,Montana,All ages,All Sexes (total),550.0
+All classes,2023,Nebraska,All ages,All Sexes (total),851.0
+All classes,2023,Nevada,All ages,All Sexes (total),634.0
+All classes,2023,New Hampshire,All ages,All Sexes (total),699.0
+All classes,2023,New Jersey,All ages,All Sexes (total),811.0
+All classes,2023,New Mexico,All ages,All Sexes (total),616.0
+All classes,2023,New York,All ages,All Sexes (total),841.0
+All classes,2023,North Carolina,All ages,All Sexes (total),787.0
+All classes,2023,North Dakota,All ages,All Sexes (total),665.0
+All classes,2023,Ohio,All ages,All Sexes (total),857.0
+All classes,2023,Oklahoma,All ages,All Sexes (total),833.0
+All classes,2023,Oregon,All ages,All Sexes (total),455.0
+All classes,2023,Pennsylvania,All ages,All Sexes (total),787.0
+All classes,2023,Rhode Island,All ages,All Sexes (total),771.0
+All classes,2023,South Carolina,All ages,All Sexes (total),872.0
+All classes,2023,South Dakota,All ages,All Sexes (total),725.0
+All classes,2023,Tennessee,All ages,All Sexes (total),1023.0
+All classes,2023,Texas,All ages,All Sexes (total),805.0
+All classes,2023,Utah,All ages,All Sexes (total),635.0
+All classes,2023,Vermont,All ages,All Sexes (total),577.0
+All classes,2023,Virginia,All ages,All Sexes (total),747.0
+All classes,2023,Washington,All ages,All Sexes (total),466.0
+All classes,2023,West Virginia,All ages,All Sexes (total),1253.0
+All classes,2023,Wisconsin,All ages,All Sexes (total),593.0
+All classes,2023,Wyoming,All ages,All Sexes (total),714.0
+All classes,2024,Alabama,All ages,All Sexes (total),1027.0
+All classes,2024,Alaska,All ages,All Sexes (total),478.0
+All classes,2024,Arizona,All ages,All Sexes (total),632.0
+All classes,2024,Arkansas,All ages,All Sexes (total),1014.0
+All classes,2024,California,All ages,All Sexes (total),513.0
+All classes,2024,Colorado,All ages,All Sexes (total),501.0
+All classes,2024,Connecticut,All ages,All Sexes (total),754.0
+All classes,2024,Delaware,All ages,All Sexes (total),751.0
+All classes,2024,District Of Columbia,All ages,All Sexes (total),795.0
+All classes,2024,Florida,All ages,All Sexes (total),784.0
+All classes,2024,Georgia,All ages,All Sexes (total),810.0
+All classes,2024,Hawaii,All ages,All Sexes (total),600.0
+All classes,2024,Idaho,All ages,All Sexes (total),557.0
+All classes,2024,Illinois,All ages,All Sexes (total),744.0
+All classes,2024,Indiana,All ages,All Sexes (total),826.0
+All classes,2024,Iowa,All ages,All Sexes (total),764.0
+All classes,2024,Kansas,All ages,All Sexes (total),832.0
+All classes,2024,Kentucky,All ages,All Sexes (total),1089.0
+All classes,2024,Louisiana,All ages,All Sexes (total),1047.0
+All classes,2024,Maine,All ages,All Sexes (total),664.0
+All classes,2024,Maryland,All ages,All Sexes (total),681.0
+All classes,2024,Massachusetts,All ages,All Sexes (total),695.0
+All classes,2024,Michigan,All ages,All Sexes (total),812.0
+All classes,2024,Minnesota,All ages,All Sexes (total),570.0
+All classes,2024,Mississippi,All ages,All Sexes (total),1167.0
+All classes,2024,Missouri,All ages,All Sexes (total),757.0
+All classes,2024,Montana,All ages,All Sexes (total),533.0
+All classes,2024,Nebraska,All ages,All Sexes (total),840.0
+All classes,2024,Nevada,All ages,All Sexes (total),621.0
+All classes,2024,New Hampshire,All ages,All Sexes (total),729.0
+All classes,2024,New Jersey,All ages,All Sexes (total),791.0
+All classes,2024,New Mexico,All ages,All Sexes (total),619.0
+All classes,2024,New York,All ages,All Sexes (total),836.0
+All classes,2024,North Carolina,All ages,All Sexes (total),787.0
+All classes,2024,North Dakota,All ages,All Sexes (total),689.0
+All classes,2024,Ohio,All ages,All Sexes (total),865.0
+All classes,2024,Oklahoma,All ages,All Sexes (total),803.0
+All classes,2024,Oregon,All ages,All Sexes (total),464.0
+All classes,2024,Pennsylvania,All ages,All Sexes (total),784.0
+All classes,2024,Rhode Island,All ages,All Sexes (total),784.0
+All classes,2024,South Carolina,All ages,All Sexes (total),853.0
+All classes,2024,South Dakota,All ages,All Sexes (total),759.0
+All classes,2024,Tennessee,All ages,All Sexes (total),983.0
+All classes,2024,Texas,All ages,All Sexes (total),791.0
+All classes,2024,Utah,All ages,All Sexes (total),617.0
+All classes,2024,Vermont,All ages,All Sexes (total),609.0
+All classes,2024,Virginia,All ages,All Sexes (total),754.0
+All classes,2024,Washington,All ages,All Sexes (total),472.0
+All classes,2024,West Virginia,All ages,All Sexes (total),1216.0
+All classes,2024,Wisconsin,All ages,All Sexes (total),588.0
+All classes,2024,Wyoming,All ages,All Sexes (total),682.0

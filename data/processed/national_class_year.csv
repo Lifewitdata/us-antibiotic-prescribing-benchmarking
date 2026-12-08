@@ -1,0 +1,67 @@
+antibiotic_class,year,location,age,sex,rate,total_rate,share_pct
+All classes,2019,National,All ages,All Sexes (total),765.0,765.0,100.0
+B-lactams increased activity,2019,National,All ages,All Sexes (total),87.0,765.0,11.372549019607844
+Cephalosporins,2019,National,All ages,All Sexes (total),113.0,765.0,14.77124183006536
+Fluoroquinolones,2019,National,All ages,All Sexes (total),58.0,765.0,7.5816993464052285
+Lincosamides,2019,National,All ages,All Sexes (total),29.0,765.0,3.7908496732026142
+Macrolides,2019,National,All ages,All Sexes (total),121.0,765.0,15.816993464052286
+Other,2019,National,All ages,All Sexes (total),2.0,765.0,0.261437908496732
+Penicillins,2019,National,All ages,All Sexes (total),179.0,765.0,23.398692810457515
+Tetracycline,2019,National,All ages,All Sexes (total),76.0,765.0,9.934640522875817
+Trimethoprim-sulfamethoxazole,2019,National,All ages,All Sexes (total),53.0,765.0,6.928104575163399
+Urinary anti-infectives,2019,National,All ages,All Sexes (total),46.0,765.0,6.0130718954248366
+All classes,2020,National,All ages,All Sexes (total),613.0,613.0,100.0
+B-lactams increased activity,2020,National,All ages,All Sexes (total),64.0,613.0,10.440456769983687
+Cephalosporins,2020,National,All ages,All Sexes (total),92.0,613.0,15.00815660685155
+Fluoroquinolones,2020,National,All ages,All Sexes (total),48.0,613.0,7.830342577487764
+Lincosamides,2020,National,All ages,All Sexes (total),26.0,613.0,4.241435562805873
+Macrolides,2020,National,All ages,All Sexes (total),88.0,613.0,14.355628058727568
+Other,2020,National,All ages,All Sexes (total),2.0,613.0,0.3262642740619902
+Penicillins,2020,National,All ages,All Sexes (total),131.0,613.0,21.37030995106036
+Tetracycline,2020,National,All ages,All Sexes (total),69.0,613.0,11.256117455138662
+Trimethoprim-sulfamethoxazole,2020,National,All ages,All Sexes (total),47.0,613.0,7.6672104404567705
+Urinary anti-infectives,2020,National,All ages,All Sexes (total),46.0,613.0,7.504078303425775
+All classes,2021,National,All ages,All Sexes (total),636.0,636.0,100.0
+B-lactams increased activity,2021,National,All ages,All Sexes (total),68.0,636.0,10.69182389937107
+Cephalosporins,2021,National,All ages,All Sexes (total),95.0,636.0,14.937106918238992
+Fluoroquinolones,2021,National,All ages,All Sexes (total),45.0,636.0,7.0754716981132075
+Lincosamides,2021,National,All ages,All Sexes (total),26.0,636.0,4.088050314465408
+Macrolides,2021,National,All ages,All Sexes (total),90.0,636.0,14.150943396226415
+Other,2021,National,All ages,All Sexes (total),2.0,636.0,0.3144654088050315
+Penicillins,2021,National,All ages,All Sexes (total),140.0,636.0,22.0125786163522
+Tetracycline,2021,National,All ages,All Sexes (total),75.0,636.0,11.79245283018868
+Trimethoprim-sulfamethoxazole,2021,National,All ages,All Sexes (total),46.0,636.0,7.232704402515723
+Urinary anti-infectives,2021,National,All ages,All Sexes (total),49.0,636.0,7.70440251572327
+All classes,2022,National,All ages,All Sexes (total),709.0,709.0,100.0
+B-lactams increased activity,2022,National,All ages,All Sexes (total),86.0,709.0,12.129760225669958
+Cephalosporins,2022,National,All ages,All Sexes (total),108.0,709.0,15.2327221438646
+Fluoroquinolones,2022,National,All ages,All Sexes (total),44.0,709.0,6.205923836389281
+Lincosamides,2022,National,All ages,All Sexes (total),25.0,709.0,3.5260930888575457
+Macrolides,2022,National,All ages,All Sexes (total),108.0,709.0,15.2327221438646
+Other,2022,National,All ages,All Sexes (total),2.0,709.0,0.2820874471086037
+Penicillins,2022,National,All ages,All Sexes (total),159.0,709.0,22.425952045133993
+Tetracycline,2022,National,All ages,All Sexes (total),81.0,709.0,11.42454160789845
+Trimethoprim-sulfamethoxazole,2022,National,All ages,All Sexes (total),44.0,709.0,6.205923836389281
+Urinary anti-infectives,2022,National,All ages,All Sexes (total),51.0,709.0,7.193229901269394
+All classes,2023,National,All ages,All Sexes (total),752.0,752.0,100.0
+B-lactams increased activity,2023,National,All ages,All Sexes (total),98.0,752.0,13.031914893617023
+Cephalosporins,2023,National,All ages,All Sexes (total),116.0,752.0,15.425531914893616
+Fluoroquinolones,2023,National,All ages,All Sexes (total),44.0,752.0,5.851063829787234
+Lincosamides,2023,National,All ages,All Sexes (total),24.0,752.0,3.1914893617021276
+Macrolides,2023,National,All ages,All Sexes (total),104.0,752.0,13.829787234042554
+Other,2023,National,All ages,All Sexes (total),2.0,752.0,0.26595744680851063
+Penicillins,2023,National,All ages,All Sexes (total),181.0,752.0,24.069148936170212
+Tetracycline,2023,National,All ages,All Sexes (total),86.0,752.0,11.436170212765957
+Trimethoprim-sulfamethoxazole,2023,National,All ages,All Sexes (total),43.0,752.0,5.718085106382978
+Urinary anti-infectives,2023,National,All ages,All Sexes (total),53.0,752.0,7.047872340425531
+All classes,2024,National,All ages,All Sexes (total),752.0,752.0,100.0
+B-lactams increased activity,2024,National,All ages,All Sexes (total),101.0,752.0,13.430851063829788
+Cephalosporins,2024,National,All ages,All Sexes (total),116.0,752.0,15.425531914893616
+Fluoroquinolones,2024,National,All ages,All Sexes (total),42.0,752.0,5.585106382978723
+Lincosamides,2024,National,All ages,All Sexes (total),21.0,752.0,2.7925531914893615
+Macrolides,2024,National,All ages,All Sexes (total),110.0,752.0,14.627659574468085
+Other,2024,National,All ages,All Sexes (total),3.0,752.0,0.39893617021276595
+Penicillins,2024,National,All ages,All Sexes (total),171.0,752.0,22.73936170212766
+Tetracycline,2024,National,All ages,All Sexes (total),91.0,752.0,12.101063829787234
+Trimethoprim-sulfamethoxazole,2024,National,All ages,All Sexes (total),41.0,752.0,5.452127659574469
+Urinary anti-infectives,2024,National,All ages,All Sexes (total),56.0,752.0,7.446808510638298
